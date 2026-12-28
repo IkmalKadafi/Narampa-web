@@ -14,9 +14,9 @@ use axum::{
 use content::{ContactConfig, SiteData, build_site_data};
 use serde::{Deserialize, Serialize};
 use std::{
-    env,
+    env, fs,
     net::{IpAddr, Ipv4Addr, SocketAddr},
-    path::PathBuf,
+    path::{Path, PathBuf},
     sync::Arc,
 };
 use tower_http::services::ServeDir;
@@ -295,10 +295,126 @@ fn resolve_static_dir() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("static")
 }
 
+fn write_file(path: &Path, content: &str) -> Result<(), String> {
+    if let Some(parent) = path.parent() {
+        fs::create_dir_all(parent)
+            .map_err(|e| format!("Gagal membuat folder {}: {e}", parent.display()))?;
+    }
+    fs::write(path, content).map_err(|e| format!("Gagal menulis {}: {e}", path.display()))
+}
+
+fn export_static_site(
+    site_data: &SiteData,
+    dist_dir: &Path,
+    worker_data_path: &Path,
+) -> Result<(), String> {
+    let home_html = HomeTemplate {
+        data: site_data,
+        active_nav: "home",
+        is_dark_hero: true,
+        canonical_path: "/",
+    }
+    .render()
+    .map_err(|e| format!("Gagal render home.html: {e}"))?;
+
+    let about_html = AboutTemplate {
+        data: site_data,
+        active_nav: "about",
+        is_dark_hero: true,
+        canonical_path: "/about",
+    }
+    .render()
+    .map_err(|e| format!("Gagal render about.html: {e}"))?;
+
+    let portfolio_html = PortfolioTemplate {
+        data: site_data,
+        active_nav: "portfolio",
+        is_dark_hero: true,
+        canonical_path: "/portfolio",
+    }
+    .render()
+    .map_err(|e| format!("Gagal render portfolio.html: {e}"))?;
+
+    let services_html = ServicesTemplate {
+        data: site_data,
+        active_nav: "services",
+        is_dark_hero: true,
+        canonical_path: "/services",
+    }
+    .render()
+    .map_err(|e| format!("Gagal render services.html: {e}"))?;
+
+    let contact_html = ContactTemplate {
+        data: site_data,
+        active_nav: "contact",
+        is_dark_hero: true,
+        canonical_path: "/contact",
+        selected_package_id: "market-research".to_string(),
+    }
+    .render()
+    .map_err(|e| format!("Gagal render contact.html: {e}"))?;
+
+    let not_found_html = NotFoundTemplate {
+        data: site_data,
+        active_nav: "",
+        is_dark_hero: false,
+        canonical_path: "",
+    }
+    .render()
+    .map_err(|e| format!("Gagal render not_found.html: {e}"))?;
+
+    let base = &site_data.site_url;
+    let robots_txt = format!("User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n");
+    let sitemap_xml = format!(
+        r#"<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{base}/</loc><priority>1.0</priority></url>
+  <url><loc>{base}/about</loc><priority>0.8</priority></url>
+  <url><loc>{base}/portfolio</loc><priority>0.8</priority></url>
+  <url><loc>{base}/services</loc><priority>0.9</priority></url>
+  <url><loc>{base}/contact</loc><priority>0.8</priority></url>
+</urlset>
+"#
+    );
+    let headers_txt = "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n\n/static/*\n  Cache-Control: public, max-age=604800\n";
+    let redirects_txt = "/favicon.ico /static/media/logo/narampa-logomark.png 301\n";
+
+    write_file(&dist_dir.join("index.html"), &home_html)?;
+    write_file(&dist_dir.join("about/index.html"), &about_html)?;
+    write_file(&dist_dir.join("portfolio/index.html"), &portfolio_html)?;
+    write_file(&dist_dir.join("services/index.html"), &services_html)?;
+    write_file(&dist_dir.join("contact/index.html"), &contact_html)?;
+    write_file(&dist_dir.join("404.html"), &not_found_html)?;
+    write_file(&dist_dir.join("robots.txt"), &robots_txt)?;
+    write_file(&dist_dir.join("sitemap.xml"), &sitemap_xml)?;
+    write_file(&dist_dir.join("_headers"), headers_txt)?;
+    write_file(&dist_dir.join("_redirects"), redirects_txt)?;
+
+    let json = serde_json::to_string_pretty(site_data)
+        .map_err(|e| format!("Gagal serialisasi site-data.json: {e}"))?;
+    write_file(worker_data_path, &format!("{json}\n"))?;
+    Ok(())
+}
+
 #[tokio::main]
 async fn main() {
     let contact = ContactConfig::from_env();
     let site_data = Arc::new(build_site_data(contact));
+
+    if env::args().nth(1).as_deref() == Some("--export-static") {
+        let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+        let dist_dir = root.join("dist");
+        let worker_data_path = root.join("worker/site-data.json");
+        export_static_site(&site_data, &dist_dir, &worker_data_path)
+            .expect("Gagal mengekspor situs statis untuk Cloudflare");
+        println!(
+            "Ekspor statis selesai: {} & {}",
+            dist_dir.display(),
+            worker_data_path.display()
+        );
+        return;
+    }
+
     let state = AppState { site_data };
 
     let static_dir = resolve_static_dir();
@@ -693,5 +809,50 @@ mod tests {
                 .and_then(|v| v.to_str().ok()),
             Some("public, max-age=604800")
         );
+    }
+
+    #[test]
+    fn static_export_generates_all_pages_and_worker_data() {
+        let contact = ContactConfig {
+            whatsapp_number: String::new(),
+            whatsapp_display: "[NO_WA_NARAMPA]".to_string(),
+            email: "sale@narampa.biz.id".to_string(),
+            instagram: "@narampaid".to_string(),
+            instagram_url: "https://www.instagram.com/narampaid/".to_string(),
+            threads: "@narampaid".to_string(),
+            threads_url: "https://www.threads.com/@narampaid".to_string(),
+            tiktok: "@narampaid".to_string(),
+            tiktok_url: "https://www.tiktok.com/@narampaid?lang=en".to_string(),
+            is_placeholder: true,
+        };
+        let site_data = build_site_data(contact);
+        let temp_root = env::temp_dir().join("narampa_static_export_test");
+        let _ = fs::remove_dir_all(&temp_root);
+        let dist_dir = temp_root.join("dist");
+        let worker_data = temp_root.join("worker/site-data.json");
+
+        export_static_site(&site_data, &dist_dir, &worker_data)
+            .expect("static export must succeed");
+
+        for rel in [
+            "index.html",
+            "about/index.html",
+            "portfolio/index.html",
+            "services/index.html",
+            "contact/index.html",
+            "404.html",
+            "robots.txt",
+            "sitemap.xml",
+            "_headers",
+            "_redirects",
+        ] {
+            assert!(dist_dir.join(rel).is_file(), "Missing exported file `{rel}`");
+        }
+        assert!(worker_data.is_file(), "Missing worker/site-data.json");
+        let json_text = fs::read_to_string(&worker_data).unwrap();
+        assert!(json_text.contains("\"market-research\""));
+        assert!(json_text.contains("\"threads_url\""));
+
+        let _ = fs::remove_dir_all(&temp_root);
     }
 }

@@ -1,0 +1,356 @@
+{
+  "site_url": "https://narampa.biz.id",
+  "contact": {
+    "whatsapp_number": "",
+    "whatsapp_display": "[NO_WA_NARAMPA]",
+    "email": "sale@narampa.biz.id",
+    "instagram": "@narampaid",
+    "instagram_url": "https://www.instagram.com/narampaid/",
+    "threads": "@narampaid",
+    "threads_url": "https://www.threads.com/@narampaid",
+    "tiktok": "@narampaid",
+    "tiktok_url": "https://www.tiktok.com/@narampaid?lang=en",
+    "is_placeholder": true
+  },
+  "pillars": [
+    {
+      "index": "01",
+      "name": "Market Research",
+      "buyer": "UMKM berkembang dan calon pendiri brand",
+      "deliverable": "Ringkasan kompetitor, rentang harga pasar, pola keluhan pembeli, dan sudut pesan promosi siap pakai.",
+      "scheme": "Rp250.000 – Rp750.000 · sekali bayar",
+      "is_future": false
+    },
+    {
+      "index": "02",
+      "name": "Content Planner",
+      "buyer": "UMKM dengan tim foto/posting mandiri",
+      "deliverable": "Jadwal konten per 2 minggu atau bulanan lengkap dengan hook, draf teks atau skrip, dan arahan visual HP.",
+      "scheme": "Rp350.000 / 2 minggu atau Rp650.000 / bulan",
+      "is_future": false
+    },
+    {
+      "index": "03",
+      "name": "Aset Produk AI",
+      "buyer": "UMKM yang butuh variasi visual cepat",
+      "deliverable": "Foto produk atau klip pendek olahan AI berbasis foto asli Anda, siap dipakai untuk konten dan pengujian iklan.",
+      "scheme": "Rp150.000 – Rp300.000+ · per paket kuota",
+      "is_future": false
+    },
+    {
+      "index": "04",
+      "name": "Pengelolaan Meta Ads",
+      "buyer": "UMKM siap saldo iklan min. Rp1,5–2 juta/bln",
+      "deliverable": "Pemasangan dan pengelolaan iklan Click-to-WA/DM dengan pemantauan rutin dan laporan empat angka sederhana.",
+      "scheme": "Rp450.000 (trial 14 hari) · Rp750.000 – Rp1.500.000 / bulan",
+      "is_future": false
+    },
+    {
+      "index": "05",
+      "name": "Entropiata",
+      "buyer": "Berikutnya",
+      "deliverable": "Sedang kami siapkan di balik layar.",
+      "scheme": "Segera",
+      "is_future": true
+    }
+  ],
+  "portfolio_blueprints": [
+    {
+      "index": "01",
+      "code": "[01/03]",
+      "status_label": "Format kerja · sekali bayar",
+      "title": "Market Research",
+      "subtitle": "Pemetaan kompetitor, rentang harga, dan sudut pesan promosi siap pakai.",
+      "image_path": "/static/media/illus/narampa-illus-research.jpg",
+      "image_alt": "Ilustrasi editorial meja riset pasar Narampa dengan botol produk amber, buku catatan, kain hijau tua, dan jepitan terakota",
+      "summary": "Sebelum menambah stok atau biaya promosi, kami membaca cara kompetitor menjual, alasan pembeli memilih atau ragu, lalu menyusun sudut pesan yang bisa langsung Anda pakai.",
+      "deliverables": [
+        "Ringkasan 3–5 kompetitor dan rentang harga pasar",
+        "Pantauan iklan dan ulasan pembeli (tier Standar dan Kompleks)",
+        "3–5 sudut pesan promosi siap pakai",
+        "Laporan rapi PDF/slide lengkap dengan panduan audio singkat"
+      ],
+      "timeline": "2–3 hari kerja",
+      "linked_package_id": "market-research",
+      "linked_package_label": "Lihat layanan Market Research",
+      "is_reversed": false
+    },
+    {
+      "index": "02",
+      "code": "[02/03]",
+      "status_label": "Format kerja · per paket kuota",
+      "title": "Aset Produk AI (Gambar & Video)",
+      "subtitle": "Dari satu foto produk bersih menjadi beberapa variasi suasana latar siap unggah.",
+      "image_path": "/static/media/illus/narampa-illus-creative.jpg",
+      "image_alt": "Foto editorial produk kopi kemasan kraft dan cangkir keramik di atas batu travertine dengan cahaya pagi natural",
+      "summary": "Cocok saat Anda perlu variasi visual untuk konten media sosial atau pengujian materi iklan tanpa sesi studio ulang. Bentuk asli kemasan dan proporsi produk tetap dijaga.",
+      "deliverables": [
+        "4–6 foto produk olahan AI dalam maksimal 2 konsep suasana (rasio 1:1 atau 4:5)",
+        "Opsi 1–2 klip pendek gerak halus berdurasi 5–8 detik (rasio 9:16)",
+        "Persetujuan 1 foto contoh dulu sebelum sisa aset diproduksi",
+        "File dikirim via Google Drive tanpa watermark"
+      ],
+      "timeline": "2–3 hari kerja",
+      "linked_package_id": "aset-produk-ai",
+      "linked_package_label": "Lihat layanan Aset Produk AI",
+      "is_reversed": true
+    },
+    {
+      "index": "03",
+      "code": "[03/03]",
+      "status_label": "Format kerja · trial 14 hari / bulanan",
+      "title": "Pengelolaan Meta Ads & Laporan Ringkas",
+      "subtitle": "Memantau uang iklan terpakai, klik, chat masuk, dan catatan penjualan.",
+      "image_path": "/static/media/illus/narampa-illus-tracking.jpg",
+      "image_alt": "Foto editorial meja kerja analitik tenang dengan laptop, buku catatan kraft, dan cangkir keramik di cahaya pagi",
+      "summary": "Anda bisa memulai lewat uji coba 14 hari untuk melihat biaya per chat terlebih dulu sebelum berkomitmen bulanan. Laporan disusun memakai empat angka yang mudah dibaca pemilik usaha.",
+      "deliverables": [
+        "Pemasangan kampanye Click-to-WA/DM berbasis sudut pesan yang sudah dipilih",
+        "Pengecekan dan penyesuaian anggaran rutin 2x seminggu",
+        "Laporan ringkas berisi uang iklan terpakai, klik, chat masuk (biaya/chat), dan transaksi",
+        "Gratis biaya setup jika sebelumnya mengambil Market Research"
+      ],
+      "timeline": "Setup 2–3 hari kerja",
+      "linked_package_id": "meta-ads",
+      "linked_package_label": "Lihat layanan Meta Ads",
+      "is_reversed": false
+    }
+  ],
+  "case_studies": [],
+  "partners": [],
+  "packages": [
+    {
+      "id": "market-research",
+      "number": "01",
+      "name": "Market Research",
+      "category_tag": "Sekali bayar",
+      "is_monthly": false,
+      "is_featured": true,
+      "sla_duration": "2–3 hari kerja",
+      "price_range": "Rp250.000 – Rp750.000",
+      "price_start": "Rp250.000",
+      "price_unit_note": "sekali bayar sesuai cakupan",
+      "headline_summary": "Membaca kompetitor, harga pasar, dan kebiasaan pembeli sebelum Anda mengambil keputusan promosi.",
+      "best_for": "UMKM yang penjualannya mulai datar, atau brand baru yang ingin menguji arah pasar sebelum meluncur.",
+      "consumer_note": "Siapkan 1 sampai 2 nama kompetitor di awal agar riset lebih terarah. Hasil riset menjadi bahan pertimbangan strategi, bukan pengganti perbaikan produk atau layanan toko.",
+      "tiers": [
+        {
+          "name": "Ringan",
+          "price": "Rp250.000",
+          "scope": "1 produk utama, 3 kompetitor dari data publik, rentang harga pasar, dan 3 sudut pesan promosi.",
+          "handover": "Dokumen 1–2 halaman (PDF atau Notion) dan penjelasan audio 2–3 menit."
+        },
+        {
+          "name": "Standar",
+          "price": "Rp450.000 – Rp500.000",
+          "scope": "1–2 kategori produk, 4–5 kompetitor, pantauan Meta Ad Library, rangkuman ulasan pembeli, dan 5 sudut pesan promosi.",
+          "handover": "Dokumen 4–5 slide, ringkasan lewat chat, dan penjelasan audio 3–5 menit."
+        },
+        {
+          "name": "Kompleks",
+          "price": "Rp750.000",
+          "scope": "Multi produk, 5 kompetitor (opsi cek alur chat maks. 3 kompetitor), peta posisi pasar, dan ide bundel produk.",
+          "handover": "Dokumen 6–8 slide dan 1 sesi diskusi 20–30 menit."
+        }
+      ]
+    },
+    {
+      "id": "content-planner",
+      "number": "02",
+      "name": "Content Planner",
+      "category_tag": "2 mingguan / bulanan",
+      "is_monthly": true,
+      "is_featured": false,
+      "sla_duration": "Dikirim per gelombang 2 minggu",
+      "price_range": "Rp350.000 – Rp650.000",
+      "price_start": "Rp350.000",
+      "price_unit_note": "per 2 minggu atau per bulan",
+      "headline_summary": "Jadwal tayang dan draf konten agar akun usaha tetap aktif dengan pesan yang konsisten.",
+      "best_for": "UMKM yang sudah punya staf untuk mengambil foto atau video HP dan mengunggah konten, tetapi butuh arahan materi.",
+      "consumer_note": "Bisa dipadukan dengan Aset Produk AI bila tim Anda belum sempat memotret produk sendiri.",
+      "tiers": [
+        {
+          "name": "Bi-Weekly (2 Minggu)",
+          "price": "Rp350.000 / 2 minggu",
+          "scope": "8 slot konten (masalah pembeli, bukti produk, dan penawaran) lengkap dengan hook, draf teks atau skrip, dan contoh referensi foto HP.",
+          "handover": "Papan jadwal Notion atau Sheets, penjelasan audio 3–5 menit, dan maks. 1x revisi minor per gelombang."
+        },
+        {
+          "name": "Bulanan (Reguler)",
+          "price": "Rp650.000 / bulan",
+          "scope": "16–20 slot konten dikirim dalam 2 gelombang, dilengkapi 1x evaluasi ringan di akhir bulan.",
+          "handover": "Papan jadwal Notion atau Sheets, penjelasan audio, dan maks. 1x revisi minor per gelombang."
+        }
+      ]
+    },
+    {
+      "id": "aset-produk-ai",
+      "number": "03",
+      "name": "Aset Produk AI",
+      "category_tag": "Per paket kuota",
+      "is_monthly": false,
+      "is_featured": false,
+      "sla_duration": "2–3 hari kerja",
+      "price_range": "Rp150.000 – Rp300.000+",
+      "price_start": "Rp150.000",
+      "price_unit_note": "per paket kuota aset",
+      "headline_summary": "Mengolah foto produk asli Anda menjadi beberapa variasi suasana latar untuk konten dan iklan.",
+      "best_for": "UMKM yang butuh variasi visual lebih cepat tanpa sesi foto studio berulang.",
+      "consumer_note": "Kirim 1 sampai 2 foto produk asli sebelum pembayaran untuk pengecekan kualitas. Cocok untuk variasi suasana latar, bukan foto detail mikro seperti jahitan atau label sangat kecil.",
+      "tiers": [
+        {
+          "name": "Paket Foto (Variasi Latar)",
+          "price": "Rp150.000 – Rp250.000 / paket",
+          "scope": "4–6 foto produk dalam maks. 2 konsep suasana, rasio 1:1 atau 4:5.",
+          "handover": "Persetujuan 1 foto contoh dulu, revisi minor di tahap contoh, file dikirim lewat Google Drive tanpa watermark."
+        },
+        {
+          "name": "Paket Video Pendek (AI Motion)",
+          "price": "Rp300.000+ / paket",
+          "scope": "1–2 klip pendek 5–8 detik (rasio 9:16) dengan gerak kamera halus tanpa dialog kompleks.",
+          "handover": "Maks. 1x revisi minor di luar ganti konsep atau produk, dikirim lewat Google Drive tanpa watermark."
+        },
+        {
+          "name": "Bundle Eksekusi",
+          "price": "Lebih hemat dari eceran",
+          "scope": "1 gelombang Content Planner dipadukan dengan 4–6 foto AI yang langsung disesuaikan ke tiap slot konten.",
+          "handover": "Termasuk persetujuan 1 foto contoh dan maks. 1x revisi minor teks."
+        }
+      ]
+    },
+    {
+      "id": "meta-ads",
+      "number": "04",
+      "name": "Pengelolaan Meta Ads",
+      "category_tag": "Trial 14 hari / bulanan",
+      "is_monthly": true,
+      "is_featured": false,
+      "sla_duration": "Setup 2–3 hari kerja",
+      "price_range": "Rp450.000 – Rp1.500.000",
+      "price_start": "Rp450.000",
+      "price_unit_note": "di luar saldo iklan ke Meta",
+      "headline_summary": "Pemasangan dan pengelolaan iklan Click-to-WA atau DM dengan pemantauan rutin setiap minggu.",
+      "best_for": "UMKM dengan admin chat aktif di jam kerja dan alokasi saldo iklan tersendiri langsung ke Meta.",
+      "consumer_note": "Narampa fokus mengelola biaya klik dan biaya chat masuk. Kecepatan balas chat dan proses closing tetap berada di tim Anda.",
+      "tiers": [
+        {
+          "name": "Trial Testing (14 Hari)",
+          "price": "Rp450.000 / 14 hari",
+          "scope": "Khusus klien baru: 1 kampanye Click-to-WA atau DM, 2 kelompok audiens, dan 3 variasi materi untuk melihat biaya per chat sebelum lanjut bulanan.",
+          "handover": "Laporan hari ke-14 (PDF atau tabel) dan penjelasan audio 3 menit."
+        },
+        {
+          "name": "Starter (Bulanan)",
+          "price": "Rp750.000 / bulan",
+          "scope": "1 kampanye utama, maks. 2 kelompok audiens, 3–4 variasi materi, dan pengecekan rutin 2x seminggu.",
+          "handover": "Laporan akhir bulan dan penjelasan audio 5 menit."
+        },
+        {
+          "name": "Growth (Bulanan)",
+          "price": "Rp1.250.000 – Rp1.500.000 / bulan",
+          "scope": "1–2 kampanye (uji materi dan retargeting), pembaruan materi tiap 2 minggu, dan penyesuaian audiens berkala.",
+          "handover": "Laporan bulanan, 1 sesi diskusi 20 menit, dan saran penyesuaian penawaran."
+        }
+      ]
+    }
+  ],
+  "sla_steps": [
+    {
+      "step_code": "01",
+      "window": "Awal proyek",
+      "title": "Brief dan cek bahan",
+      "detail": "Anda mengisi data produk beserta bahan awal (nama kompetitor atau foto produk asli) sebelum pengerjaan dimulai."
+    },
+    {
+      "step_code": "02",
+      "window": "Hari 1–2",
+      "title": "Pengerjaan awal",
+      "detail": "Tim mulai memetakan data pasar, menyusun slot konten, atau menyiapkan contoh visual pertama untuk persetujuan Anda."
+    },
+    {
+      "step_code": "03",
+      "window": "Hari 2–3",
+      "title": "Finalisasi dan pemasangan",
+      "detail": "Dokumen riset, papan jadwal, aset Google Drive, atau kampanye iklan dirampungkan dan diserahkan."
+    },
+    {
+      "step_code": "04",
+      "window": "Akhir periode",
+      "title": "Laporan dan evaluasi",
+      "detail": "Anda menerima ringkasan hasil beserta penjelasan audio singkat sebagai dasar langkah berikutnya."
+    }
+  ],
+  "narampa_responsibilities": [
+    {
+      "title": "Riset dan materi",
+      "detail": "Menyusun dokumen riset, jadwal konten, atau aset visual sesuai cakupan paket yang dipilih."
+    },
+    {
+      "title": "Keaslian kemasan",
+      "detail": "Menjaga bentuk dan proporsi asli produk pada setiap olahan Aset Produk AI."
+    },
+    {
+      "title": "Pemantauan iklan",
+      "detail": "Mengecek biaya klik dan biaya chat 2x seminggu serta menghentikan materi yang terlalu mahal."
+    },
+    {
+      "title": "Pelaporan terbuka",
+      "detail": "Menyampaikan angka performa apa adanya tanpa istilah teknis yang membingungkan."
+    }
+  ],
+  "client_responsibilities": [
+    {
+      "title": "Saldo iklan Meta",
+      "detail": "Minimal Rp1,5–2 juta per bulan untuk layanan Meta Ads, dibayar langsung melalui akun iklan Anda."
+    },
+    {
+      "title": "Foto produk asli",
+      "detail": "Mengirim foto produk yang terang dan fokus agar hasil olahan visual tetap natural."
+    },
+    {
+      "title": "Layanan chat dan penjualan",
+      "detail": "Admin aktif membalas pesan WA atau DM selama jam operasional toko."
+    },
+    {
+      "title": "Rekap angka transaksi",
+      "detail": "Mengirim 1 angka total transaksi dari iklan di akhir periode. Narampa tidak memberikan garansi omzet pasti."
+    }
+  ],
+  "preflight_items": [
+    {
+      "id": 1,
+      "code": "PF-01",
+      "area": "Produk, stok, dan margin",
+      "requirement": "Stok aman untuk memenuhi pesanan, harga jual dan promo sudah final, dan margin cukup menyerap biaya promosi.",
+      "consequence": "Sebaiknya rapikan penawaran dan stok dulu sebelum iklan dinyalakan."
+    },
+    {
+      "id": 2,
+      "code": "PF-02",
+      "area": "Foto dan materi produk",
+      "requirement": "Tersedia 1–2 foto produk asli yang terang dan tidak buram untuk kebutuhan konten, iklan, atau olahan Aset Produk AI.",
+      "consequence": "Bila foto belum layak, kami kirim panduan foto HP sederhana dulu sebelum produksi."
+    },
+    {
+      "id": 3,
+      "code": "PF-03",
+      "area": "Akses dan saldo iklan",
+      "requirement": "Akun iklan aktif dan metode pembayaran siap dengan saldo minimal Rp1,5–2 juta per bulan langsung ke Meta.",
+      "consequence": "Untuk anggaran di bawah itu, lebih aman mulai dari Content Planner dan Aset Produk AI dulu."
+    },
+    {
+      "id": 4,
+      "code": "PF-04",
+      "area": "Admin atau CS aktif",
+      "requirement": "Ada admin yang siap membalas chat WA atau DM pembeli selama jam operasional toko.",
+      "consequence": "Tanpa CS aktif, iklan berisiko mendatangkan pesan masuk yang tidak terlayani."
+    },
+    {
+      "id": 5,
+      "code": "PF-05",
+      "area": "Rekap transaksi akhir periode",
+      "requirement": "Bersedia mengirim 1 angka total transaksi yang berasal dari iklan di akhir periode laporan.",
+      "consequence": "Tanpa angka ini, laporan hanya mencakup klik dan jumlah chat masuk dari Meta."
+    }
+  ]
+}

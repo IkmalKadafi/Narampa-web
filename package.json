@@ -1,0 +1,10 @@
+{
+  "name": "narampa-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build:cf": "node scripts/prepare-cf.mjs",
+    "deploy:cf": "node scripts/prepare-cf.mjs && npx wrangler deploy"
+  }
+}

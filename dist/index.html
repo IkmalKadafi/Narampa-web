@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narampa — Selaras kerjanya, nyata hasilnya.</title>
+  <meta name="description" content="Narampa membantu UMKM membaca permintaan pasar, menyiapkan materi promosi, dan mengukur iklan mana yang menghasilkan penjualan.">
+  
+  <link rel="canonical" href="https://narampa.biz.id/">
+  <meta property="og:url" content="https://narampa.biz.id/">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Narampa">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Narampa — Selaras kerjanya, nyata hasilnya.">
+  <meta property="og:description" content="Narampa membantu UMKM membaca permintaan pasar, menyiapkan materi promosi, dan mengukur iklan mana yang menghasilkan penjualan.">
+  <meta property="og:image" content="https://narampa.biz.id/static/media/hero/narampa-hero-portfolio.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/static/media/logo/narampa-logomark.png">
+  <link rel="apple-touch-icon" href="/static/media/logo/narampa-logomark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/narampa.css?v=20261228b">
+</head>
+<body class="page-dark-hero">
+  <div id="topSentinel" class="top-sentinel" aria-hidden="true"></div>
+
+  <!-- FLOATING ISLAND NAVIGATION -->
+  <header class="island-header is-cinema-mode" id="islandHeader">
+    <div class="island-bar">
+      <a href="/" class="brand-link" aria-label="Narampa, halaman utama">
+        <span class="wordmark-badge">
+          <img src="/static/media/logo/narampa-wordmark.png" alt="Narampa" class="header-wordmark" width="91" height="22">
+        </span>
+      </a>
+
+      <nav class="island-nav" aria-label="Navigasi utama">
+        <a href="/about">About Us</a>
+        <a href="/portfolio">Portfolio</a>
+        <a href="/services">Services</a>
+        <a href="/contact">Contact</a>
+      </nav>
+
+      <div class="island-actions">
+        <a href="/contact" class="btn-pill btn-pill-accent btn-pill-sm island-cta">
+          <span>Konsultasi</span>
+          <span class="btn-icon-circle" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+            </svg>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mobileOverlay"
+          aria-label="Buka menu navigasi"
+        >
+          <span class="hb-line hb-line-top"></span>
+          <span class="hb-line hb-line-bottom"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- FULL-SCREEN STAGGERED MENU OVERLAY -->
+  <div class="menu-overlay" id="mobileOverlay" role="dialog" aria-modal="true" aria-label="Menu navigasi Narampa" hidden>
+    <div class="menu-overlay-inner">
+      <nav class="overlay-links" aria-label="Tautan navigasi mobile">
+        <a href="/" class="overlay-link" style="--i: 0">Home</a>
+        <a href="/about" class="overlay-link" style="--i: 1">About Us</a>
+        <a href="/portfolio" class="overlay-link" style="--i: 2">Portfolio</a>
+        <a href="/services" class="overlay-link" style="--i: 3">Services</a>
+        <a href="/contact" class="overlay-link" style="--i: 4">Contact</a>
+      </nav>
+
+      <div class="overlay-meta" style="--i: 5">
+        <p class="overlay-motto">Rampa' Lakona, Nyata Hasella</p>
+        <div class="overlay-contacts">
+          <a href="mailto:sale@narampa.biz.id" class="contact-link contact-link-light">sale@narampa.biz.id</a>
+          <a href="https://www.instagram.com/narampaid/" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-light">Instagram · @narampaid</a>
+          <a href="https://www.threads.com/@narampaid" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-light">Threads · @narampaid</a>
+          <a href="https://www.tiktok.com/@narampaid?lang=en" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-light">TikTok · @narampaid</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    
+<!-- BAB 1: FULL-VIEWPORT CINEMATIC HERO (Loop 1 jernih -> blur lembut -> motto besar ke tengah) -->
+<section class="hero-stage" id="heroStage" aria-label="Pembuka Narampa">
+  <div class="hero-video-layer" aria-hidden="true">
+    <video
+      id="heroFilm"
+      class="hero-video"
+      autoplay
+      muted
+      playsinline
+      preload="auto"
+    >
+      <source src="/static/media/video/narampa-hero-editorial.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="hero-veil" aria-hidden="true"></div>
+
+  <div class="hero-center" id="heroCenter">
+    <div class="hero-center-inner">
+      <p class="hero-kicker" style="--d: 0">Narampa · Rampa' Lakona, Nyata Hasella</p>
+      <h1 class="hero-editorial-title" style="--d: 1">
+        <span class="hero-title-line-1">Selaras kerjanya,</span>
+        <span class="hero-title-line-2">nyata hasilnya<span class="hero-dot">.</span></span>
+      </h1>
+      <p class="hero-subtitle" style="--d: 2">
+        Kami merangkai riset pasar, materi promosi, dan Meta Ads dalam satu alur, sehingga setiap biaya promosi UMKM bisa dilacak sampai ke transaksi.
+      </p>
+      <div class="hero-cta-group" style="--d: 3">
+        <a href="/services" class="btn-pill btn-pill-accent">
+          <span>Lihat layanan</span>
+          <span class="btn-icon-circle" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+            </svg>
+          </span>
+        </a>
+        <a href="/contact" class="btn-pill btn-pill-ghost-light">
+          <span>Cek kesiapan bisnis</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about-preview" class="hero-scroll-cue">Gulir ke bawah ↓</a>
+
+  <button
+    type="button"
+    id="heroAudioToggle"
+    class="hero-audio-toggle"
+    aria-pressed="false"
+    aria-label="Aktifkan suara ambiance"
+  >
+    <span class="audio-bars" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+    <span class="audio-toggle-label">Suara</span>
+  </button>
+
+  <div class="hero-cinema-bar">
+    <div class="cinema-progress" aria-hidden="true">
+      <div class="cinema-progress-fill" id="heroProgressFill"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BAB 2: ABOUT US — ATMOSPHERIC VIDEO BACKDROP (Designer drawing banyan logo) -->
+<section class="video-backdrop-band" id="about-preview" aria-label="Tentang Narampa">
+  <div class="backdrop-video-layer" aria-hidden="true">
+    <video
+      id="aboutBackdropFilm"
+      class="backdrop-video"
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      data-lazy-play
+    >
+      <source src="/static/media/video/narampa-about-banyan.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="backdrop-veil" aria-hidden="true"></div>
+
+  <div class="container backdrop-inner">
+    <div class="about-band-grid">
+      <div class="bezel-shell bezel-shell-glass reveal">
+        <div class="bezel-core folio-compact">
+          <div class="folio-banyan-wrap">
+            <img
+              src="/static/media/logo/narampa-logomark.png"
+              alt="Logo pohon beringin Narampa"
+              class="folio-banyan-mark"
+              width="84"
+              height="64"
+              loading="lazy"
+            >
+          </div>
+          <div class="folio-headword">
+            <span class="folio-word">Narampa.</span>
+            <span class="folio-phonetic mono-num">/na.ram.pa/</span>
+          </div>
+          <p class="folio-pos">Nomina · Berakar dari <em>rampa' naong brèngèn korong</em></p>
+          <dl class="folio-roots">
+            <div>
+              <dt>Naong</dt>
+              <dd>Naungan dan fondasi depan bisnis yang rapi sebelum promosi diperbesar.</dd>
+            </div>
+            <div>
+              <dt>Rampa'</dt>
+              <dd>Menyatukan profil, katalog, konten, alur chat, dan iklan ke satu arah: transaksi.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="about-band-copy reveal">
+        <span class="about-kicker">About Us</span>
+        <h2 class="about-editorial-title">
+          <span class="about-title-strong">Tumbuh serempak</span>
+          <span class="about-title-soft">di atas satu pijakan data<span class="hero-dot">.</span></span>
+        </h2>
+        <p>
+          Kami membantu UMKM membaca arah permintaan, menyusun penawaran yang pas dengan keluhan pembeli, dan mengukur langsung iklan mana yang berakhir menjadi penjualan.
+        </p>
+        <div class="about-band-actions">
+          <a href="/about" class="btn-pill btn-pill-accent">
+            <span>Kenali Narampa</span>
+            <span class="btn-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- BAB 3: PORTFOLIO — ASYMMETRIC MAGAZINE SPREAD (3 Ilustrasi Nano Banana) -->
+<section class="editorial-section" id="portfolio-preview">
+  <div class="container">
+    <div class="chapter-header reveal">
+      <div class="section-intro">
+        <span class="section-pill">Portfolio</span>
+        <h2 class="section-display">Seperti apa hasil kerjanya. <span class="h-muted">Tiga wujud hasil kerja sesuai layanan yang Anda pilih.</span></h2>
+        <p class="prose-lead">
+          Gambaran nyata dari dokumen riset, variasi visual produk, sampai laporan iklan yang Anda terima saat bekerja bersama kami.
+        </p>
+      </div>
+      <a href="/portfolio" class="btn-pill btn-pill-primary">
+        <span>Lihat portofolio</span>
+        <span class="btn-icon-circle" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+
+    <div class="magazine-spread">
+      
+      
+      <a href="/portfolio#kasus-01" class="mag-card mag-hero reveal">
+        <div class="bezel-shell">
+          <div class="bezel-core mag-media-core">
+            <img src="/static/media/illus/narampa-illus-research.jpg" alt="Ilustrasi editorial meja riset pasar Narampa dengan botol produk amber, buku catatan, kain hijau tua, dan jepitan terakota" loading="lazy">
+          </div>
+        </div>
+        <div class="mag-caption">
+          <div class="mag-meta">
+            <span class="mono-num mag-code">[01/03]</span>
+            <span>2–3 hari kerja</span>
+          </div>
+          <h3>Market Research</h3>
+          <p>Pemetaan kompetitor, rentang harga, dan sudut pesan promosi siap pakai.</p>
+        </div>
+      </a>
+      
+      
+      
+      
+      
+      
+
+      <div class="mag-sub-row">
+        
+        
+        
+        
+        <a href="/portfolio#kasus-02" class="mag-card reveal">
+          <div class="bezel-shell">
+            <div class="bezel-core mag-media-core">
+              <img src="/static/media/illus/narampa-illus-creative.jpg" alt="Foto editorial produk kopi kemasan kraft dan cangkir keramik di atas batu travertine dengan cahaya pagi natural" loading="lazy">
+            </div>
+          </div>
+          <div class="mag-caption">
+            <div class="mag-meta">
+              <span class="mono-num mag-code">[02/03]</span>
+              <span>2–3 hari kerja</span>
+            </div>
+            <h3>Aset Produk AI (Gambar &#38; Video)</h3>
+            <p>Dari satu foto produk bersih menjadi beberapa variasi suasana latar siap unggah.</p>
+          </div>
+        </a>
+        
+        
+        
+        <a href="/portfolio#kasus-03" class="mag-card reveal">
+          <div class="bezel-shell">
+            <div class="bezel-core mag-media-core">
+              <img src="/static/media/illus/narampa-illus-tracking.jpg" alt="Foto editorial meja kerja analitik tenang dengan laptop, buku catatan kraft, dan cangkir keramik di cahaya pagi" loading="lazy">
+            </div>
+          </div>
+          <div class="mag-caption">
+            <div class="mag-meta">
+              <span class="mono-num mag-code">[03/03]</span>
+              <span>Setup 2–3 hari kerja</span>
+            </div>
+            <h3>Pengelolaan Meta Ads &#38; Laporan Ringkas</h3>
+            <p>Memantau uang iklan terpakai, klik, chat masuk, dan catatan penjualan.</p>
+          </div>
+        </a>
+        
+        
+      </div>
+    </div>
+
+    
+  </div>
+</section>
+
+<!-- BAB 4: SERVICES — INTERACTIVE SPLIT EXPLORER (Pottery video illustration) -->
+<section class="editorial-section section-tinted" id="services-preview">
+  <div class="container">
+    <div class="chapter-header reveal">
+      <div class="section-intro">
+        <span class="section-pill">Services</span>
+        <h2 class="section-display">Pilih titik mulai. <span class="h-muted">Sesuaikan dengan kondisi bisnis Anda sekarang.</span></h2>
+        <p class="prose-lead">
+          Mulai dari riset pasar sekali bayar, jadwal konten, variasi visual produk, sampai pengelolaan Meta Ads. Pilih salah satu layanan untuk melihat ringkasannya.
+        </p>
+      </div>
+      <a href="/services" class="text-link-editorial">Bandingkan detail layanan →</a>
+    </div>
+
+    <div class="explorer-split">
+      <div class="explorer-list reveal" role="tablist" aria-label="Pilih paket layanan Narampa">
+        
+        <button
+          type="button"
+          role="tab"
+          id="tab-market-research"
+          aria-controls="panel-market-research"
+          aria-selected="true"
+          tabindex="0"
+          class="explorer-row is-active"
+          data-explorer-target="panel-market-research"
+        >
+          <span class="mono-num exp-num">01</span>
+          <div class="exp-copy">
+            <strong>Market Research</strong>
+            <span>Sekali bayar · 2–3 hari kerja</span>
+          </div>
+          <span class="mono-num exp-price"><small>Mulai </small>Rp250.000</span>
+        </button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="tab-content-planner"
+          aria-controls="panel-content-planner"
+          aria-selected="false"
+          tabindex="-1"
+          class="explorer-row"
+          data-explorer-target="panel-content-planner"
+        >
+          <span class="mono-num exp-num">02</span>
+          <div class="exp-copy">
+            <strong>Content Planner</strong>
+            <span>2 mingguan / bulanan · Dikirim per gelombang 2 minggu</span>
+          </div>
+          <span class="mono-num exp-price"><small>Mulai </small>Rp350.000</span>
+        </button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="tab-aset-produk-ai"
+          aria-controls="panel-aset-produk-ai"
+          aria-selected="false"
+          tabindex="-1"
+          class="explorer-row"
+          data-explorer-target="panel-aset-produk-ai"
+        >
+          <span class="mono-num exp-num">03</span>
+          <div class="exp-copy">
+            <strong>Aset Produk AI</strong>
+            <span>Per paket kuota · 2–3 hari kerja</span>
+          </div>
+          <span class="mono-num exp-price"><small>Mulai </small>Rp150.000</span>
+        </button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="tab-meta-ads"
+          aria-controls="panel-meta-ads"
+          aria-selected="false"
+          tabindex="-1"
+          class="explorer-row"
+          data-explorer-target="panel-meta-ads"
+        >
+          <span class="mono-num exp-num">04</span>
+          <div class="exp-copy">
+            <strong>Pengelolaan Meta Ads</strong>
+            <span>Trial 14 hari / bulanan · Setup 2–3 hari kerja</span>
+          </div>
+          <span class="mono-num exp-price"><small>Mulai </small>Rp450.000</span>
+        </button>
+        
+        <p class="explorer-note">Ambil satu layanan dulu sesuai kebutuhan usaha Anda.</p>
+      </div>
+
+      <div class="explorer-stage reveal">
+        <div class="explorer-panels">
+          
+          <div class="bezel-shell explorer-panel is-active" id="panel-market-research" role="tabpanel" aria-labelledby="tab-market-research">
+            <div class="bezel-core exp-panel-core">
+              <div class="exp-panel-top">
+                <span class="pkg-tag">Sekali bayar</span>
+                <span class="mono-num exp-panel-price">Rp250.000 – Rp750.000</span>
+              </div>
+              <h3>Market Research</h3>
+              <p>Membaca kompetitor, harga pasar, dan kebiasaan pembeli sebelum Anda mengambil keputusan promosi.</p>
+
+              <ul class="exp-tier-list">
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Ringan</strong>
+                    <span class="mono-num exp-tier-price">Rp250.000</span>
+                  </div>
+                  <span>1 produk utama, 3 kompetitor dari data publik, rentang harga pasar, dan 3 sudut pesan promosi.</span>
+                </li>
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Standar</strong>
+                    <span class="mono-num exp-tier-price">Rp450.000 – Rp500.000</span>
+                  </div>
+                  <span>1–2 kategori produk, 4–5 kompetitor, pantauan Meta Ad Library, rangkuman ulasan pembeli, dan 5 sudut pesan promosi.</span>
+                </li>
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Kompleks</strong>
+                    <span class="mono-num exp-tier-price">Rp750.000</span>
+                  </div>
+                  <span>Multi produk, 5 kompetitor (opsi cek alur chat maks. 3 kompetitor), peta posisi pasar, dan ide bundel produk.</span>
+                </li>
+                
+              </ul>
+
+              <div class="exp-panel-links">
+                <a href="/services#layanan-market-research" class="exp-panel-link">Lihat detail layanan →</a>
+                <a href="/contact?paket=market-research" class="exp-panel-link-muted">Konsultasi</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bezel-shell explorer-panel" id="panel-content-planner" role="tabpanel" aria-labelledby="tab-content-planner">
+            <div class="bezel-core exp-panel-core">
+              <div class="exp-panel-top">
+                <span class="pkg-tag">2 mingguan / bulanan</span>
+                <span class="mono-num exp-panel-price">Rp350.000 – Rp650.000</span>
+              </div>
+              <h3>Content Planner</h3>
+              <p>Jadwal tayang dan draf konten agar akun usaha tetap aktif dengan pesan yang konsisten.</p>
+
+              <ul class="exp-tier-list">
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Bi-Weekly (2 Minggu)</strong>
+                    <span class="mono-num exp-tier-price">Rp350.000 / 2 minggu</span>
+                  </div>
+                  <span>8 slot konten (masalah pembeli, bukti produk, dan penawaran) lengkap dengan hook, draf teks atau skrip, dan contoh referensi foto HP.</span>
+                </li>
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Bulanan (Reguler)</strong>
+                    <span class="mono-num exp-tier-price">Rp650.000 / bulan</span>
+                  </div>
+                  <span>16–20 slot konten dikirim dalam 2 gelombang, dilengkapi 1x evaluasi ringan di akhir bulan.</span>
+                </li>
+                
+              </ul>
+
+              <div class="exp-panel-links">
+                <a href="/services#layanan-content-planner" class="exp-panel-link">Lihat detail layanan →</a>
+                <a href="/contact?paket=content-planner" class="exp-panel-link-muted">Konsultasi</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bezel-shell explorer-panel" id="panel-aset-produk-ai" role="tabpanel" aria-labelledby="tab-aset-produk-ai">
+            <div class="bezel-core exp-panel-core">
+              <div class="exp-panel-top">
+                <span class="pkg-tag">Per paket kuota</span>
+                <span class="mono-num exp-panel-price">Rp150.000 – Rp300.000+</span>
+              </div>
+              <h3>Aset Produk AI</h3>
+              <p>Mengolah foto produk asli Anda menjadi beberapa variasi suasana latar untuk konten dan iklan.</p>
+
+              <ul class="exp-tier-list">
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Paket Foto (Variasi Latar)</strong>
+                    <span class="mono-num exp-tier-price">Rp150.000 – Rp250.000 / paket</span>
+                  </div>
+                  <span>4–6 foto produk dalam maks. 2 konsep suasana, rasio 1:1 atau 4:5.</span>
+                </li>
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Paket Video Pendek (AI Motion)</strong>
+                    <span class="mono-num exp-tier-price">Rp300.000+ / paket</span>
+                  </div>
+                  <span>1–2 klip pendek 5–8 detik (rasio 9:16) dengan gerak kamera halus tanpa dialog kompleks.</span>
+                </li>
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Bundle Eksekusi</strong>
+                    <span class="mono-num exp-tier-price">Lebih hemat dari eceran</span>
+                  </div>
+                  <span>1 gelombang Content Planner dipadukan dengan 4–6 foto AI yang langsung disesuaikan ke tiap slot konten.</span>
+                </li>
+                
+              </ul>
+
+              <div class="exp-panel-links">
+                <a href="/services#layanan-aset-produk-ai" class="exp-panel-link">Lihat detail layanan →</a>
+                <a href="/contact?paket=aset-produk-ai" class="exp-panel-link-muted">Konsultasi</a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bezel-shell explorer-panel" id="panel-meta-ads" role="tabpanel" aria-labelledby="tab-meta-ads">
+            <div class="bezel-core exp-panel-core">
+              <div class="exp-panel-top">
+                <span class="pkg-tag">Trial 14 hari / bulanan</span>
+                <span class="mono-num exp-panel-price">Rp450.000 – Rp1.500.000</span>
+              </div>
+              <h3>Pengelolaan Meta Ads</h3>
+              <p>Pemasangan dan pengelolaan iklan Click-to-WA atau DM dengan pemantauan rutin setiap minggu.</p>
+
+              <ul class="exp-tier-list">
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Trial Testing (14 Hari)</strong>
+                    <span class="mono-num exp-tier-price">Rp450.000 / 14 hari</span>
+                  </div>
+                  <span>Khusus klien baru: 1 kampanye Click-to-WA atau DM, 2 kelompok audiens, dan 3 variasi materi untuk melihat biaya per chat sebelum lanjut bulanan.</span>
+                </li>
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Starter (Bulanan)</strong>
+                    <span class="mono-num exp-tier-price">Rp750.000 / bulan</span>
+                  </div>
+                  <span>1 kampanye utama, maks. 2 kelompok audiens, 3–4 variasi materi, dan pengecekan rutin 2x seminggu.</span>
+                </li>
+                
+                <li class="exp-tier-row">
+                  <div class="exp-tier-head">
+                    <strong>Growth (Bulanan)</strong>
+                    <span class="mono-num exp-tier-price">Rp1.250.000 – Rp1.500.000 / bulan</span>
+                  </div>
+                  <span>1–2 kampanye (uji materi dan retargeting), pembaruan materi tiap 2 minggu, dan penyesuaian audiens berkala.</span>
+                </li>
+                
+              </ul>
+
+              <div class="exp-panel-links">
+                <a href="/services#layanan-meta-ads" class="exp-panel-link">Lihat detail layanan →</a>
+                <a href="/contact?paket=meta-ads" class="exp-panel-link-muted">Konsultasi</a>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- BAND PENUTUP BERINGIN TUA (#16382C) & FOOTER -->
+  <footer class="closing-footer">
+    <svg class="supergraphic-n" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#F7F6F2" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M56 276V64c0-14 10-22 24-22h28c24 0 42 12 60 36l48 64"/>
+        <path d="M264 44v212c0 14-10 22-24 22h-28c-24 0-42-12-60-36l-48-64"/>
+        <path d="M84 248V136c0-20 12-34 30-46" stroke-width="10"/>
+        <path d="M236 72v112c0 20-12 34-30 46" stroke-width="10"/>
+      </g>
+    </svg>
+
+    <div class="container closing-inner">
+      <div class="closing-grid">
+        <div class="closing-copy">
+          <h2>Mari mulai dari satu obrolan singkat.</h2>
+          <p>
+            Ceritakan kondisi usaha dan target Anda sekarang. Kami bantu pilihkan langkah yang paling masuk akal untuk dimulai.
+          </p>
+          
+          <div class="closing-ctas">
+            <a href="/contact" class="btn-pill btn-pill-accent">
+              <span>Cek kesiapan bisnis</span>
+              <span class="btn-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </span>
+            </a>
+            <a href="/services" class="btn-pill btn-pill-ghost-light">
+              <span>Lihat layanan</span>
+            </a>
+          </div>
+          
+        </div>
+
+        <div class="closing-nav-col">
+          <nav class="footer-links" aria-label="Tautan halaman">
+            <a href="/about">About Us</a>
+            <a href="/portfolio">Portfolio</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+          </nav>
+
+          <div class="footer-connect">
+            <p class="footer-connect-title">Connect with Us!</p>
+            <div class="footer-channel-list">
+              <a href="mailto:sale@narampa.biz.id" class="footer-channel-row">
+                <span class="footer-icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="M3 7l9 6 9-6"/>
+                  </svg>
+                </span>
+                <span class="footer-channel-copy">
+                  <span>Email</span>
+                  <strong>sale@narampa.biz.id</strong>
+                </span>
+                <svg class="footer-channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+
+              <a href="https://www.instagram.com/narampaid/" target="_blank" rel="noopener noreferrer" class="footer-channel-row">
+                <span class="footer-icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <span class="footer-channel-copy">
+                  <span>Instagram</span>
+                  <strong>@narampaid</strong>
+                </span>
+                <svg class="footer-channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+
+              <a href="https://www.threads.com/@narampaid" target="_blank" rel="noopener noreferrer" class="footer-channel-row">
+                <span class="footer-icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32l-1.757-1.18c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221Z"/>
+                  </svg>
+                </span>
+                <span class="footer-channel-copy">
+                  <span>Threads</span>
+                  <strong>@narampaid</strong>
+                </span>
+                <svg class="footer-channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+
+              <a href="https://www.tiktok.com/@narampaid?lang=en" target="_blank" rel="noopener noreferrer" class="footer-channel-row">
+                <span class="footer-icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                  </svg>
+                </span>
+                <span class="footer-channel-copy">
+                  <span>TikTok</span>
+                  <strong>@narampaid</strong>
+                </span>
+                <svg class="footer-channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <div class="footer-brand">
+          <span class="footer-mark-badge">
+            <img src="/static/media/logo/narampa-logomark.png" alt="Logo beringin Narampa" width="38" height="29" loading="lazy">
+          </span>
+          <span><strong>Narampa</strong> · <em>Rampa' Lakona, Nyata Hasella</em></span>
+        </div>
+        <span class="footer-road">Since 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/app.js?v=20261228b" defer></script>
+</body>
+</html>

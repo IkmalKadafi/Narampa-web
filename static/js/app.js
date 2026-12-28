@@ -413,6 +413,14 @@
   const copyDraftBtn = document.getElementById('copyDraftBtn');
   const packageSelect = document.getElementById('packageSelect');
 
+  if (packageSelect) {
+    const requestedPkg = new URLSearchParams(window.location.search).get('paket');
+    if (requestedPkg) {
+      const match = Array.from(packageSelect.options).find((opt) => opt.value === requestedPkg);
+      if (match) packageSelect.value = requestedPkg;
+    }
+  }
+
   function getCheckedIds() {
     if (!form) return [];
     return Array.from(form.querySelectorAll('input[name="checked_ids"]:checked')).map((el) => Number(el.value));
