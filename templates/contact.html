@@ -1,0 +1,226 @@
+{% extends "base.html" %}
+
+{% block title %}Contact &amp; Pre-Flight Checklist — Narampa{% endblock %}
+{% block description %}Hubungi Narampa lewat email atau Instagram, dan cek kesiapan bisnis Anda dengan Pre-Flight Checklist sebelum beriklan.{% endblock %}
+
+{% block content %}
+<!-- 1. FULL-BLEED PHOTOGRAPHIC HERO (Bespoke Consultation Studio Photo) -->
+<section class="page-photo-hero page-hero-full" aria-label="Kontak dan cek kesiapan bisnis">
+  <div class="backdrop-video-layer" aria-hidden="true">
+    <img src="/static/media/hero/narampa-hero-contact.jpg" alt="" class="backdrop-photo">
+  </div>
+  <div class="backdrop-veil backdrop-veil-photo" aria-hidden="true"></div>
+
+  <div class="container page-hero-frame">
+    <div class="page-hero-main page-video-hero-inner">
+      <span class="about-kicker">Contact</span>
+      <h1 class="about-editorial-title about-editorial-h1">
+        <span class="about-title-strong">Mulai dari cek kesiapan<span class="hero-dot">.</span></span>
+        <span class="about-title-soft">Lalu kirim hasilnya ke kami.</span>
+      </h1>
+      <p>
+        Isi lima poin singkat di bawah ini untuk melihat apakah bisnis Anda sudah siap menjalankan Meta Ads, atau lebih aman mulai dari riset pasar, konten, atau visual produk lebih dulu.
+      </p>
+    </div>
+
+    <div class="hero-bottom-rail hero-rail-5">
+      <a href="mailto:{{ data.contact.email }}" class="hero-rail-item">
+        <span class="hero-rail-kicker">Email</span>
+        <span class="hero-rail-title">{{ data.contact.email }}</span>
+      </a>
+      <a href="{{ data.contact.instagram_url }}" target="_blank" rel="noopener noreferrer" class="hero-rail-item">
+        <span class="hero-rail-kicker">Instagram</span>
+        <span class="hero-rail-title">{{ data.contact.instagram }}</span>
+      </a>
+      <a href="{{ data.contact.threads_url }}" target="_blank" rel="noopener noreferrer" class="hero-rail-item">
+        <span class="hero-rail-kicker">Threads</span>
+        <span class="hero-rail-title">{{ data.contact.threads }}</span>
+      </a>
+      <a href="{{ data.contact.tiktok_url }}" target="_blank" rel="noopener noreferrer" class="hero-rail-item">
+        <span class="hero-rail-kicker">TikTok</span>
+        <span class="hero-rail-title">{{ data.contact.tiktok }}</span>
+      </a>
+      <a href="#preflight" class="hero-rail-item hero-rail-item-accent">
+        <span class="hero-rail-kicker">Pre-Flight</span>
+        <span class="hero-rail-title">Isi checklist kesiapan ↓</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. SALURAN KONTAK & PRE-FLIGHT PANEL -->
+<section class="editorial-section contact-main-section">
+  <div class="container contact-split">
+    <!-- KIRI: SALURAN KONTAK & RINGKASAN PROSES -->
+    <div class="contact-side reveal">
+      <h2 class="contact-side-heading">Connect with Us!</h2>
+
+      <div class="bezel-shell contact-card-shell">
+        <div class="bezel-core contact-card-core">
+          <div class="contact-channel-list">
+            <a href="mailto:{{ data.contact.email }}" class="contact-channel-row">
+              <span class="channel-icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="M3 7l9 6 9-6"/>
+                </svg>
+              </span>
+              <span class="channel-copy">
+                <span class="channel-name">Email</span>
+                <strong class="channel-handle">{{ data.contact.email }}</strong>
+              </span>
+              <svg class="channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+              </svg>
+            </a>
+
+            <a href="{{ data.contact.instagram_url }}" target="_blank" rel="noopener noreferrer" class="contact-channel-row">
+              <span class="channel-icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+              <span class="channel-copy">
+                <span class="channel-name">Instagram</span>
+                <strong class="channel-handle">{{ data.contact.instagram }}</strong>
+              </span>
+              <svg class="channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+              </svg>
+            </a>
+
+            <a href="{{ data.contact.threads_url }}" target="_blank" rel="noopener noreferrer" class="contact-channel-row">
+              <span class="channel-icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32l-1.757-1.18c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221Z"/>
+                </svg>
+              </span>
+              <span class="channel-copy">
+                <span class="channel-name">Threads</span>
+                <strong class="channel-handle">{{ data.contact.threads }}</strong>
+              </span>
+              <svg class="channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+              </svg>
+            </a>
+
+            <a href="{{ data.contact.tiktok_url }}" target="_blank" rel="noopener noreferrer" class="contact-channel-row">
+              <span class="channel-icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                </svg>
+              </span>
+              <span class="channel-copy">
+                <span class="channel-name">TikTok</span>
+                <strong class="channel-handle">{{ data.contact.tiktok }}</strong>
+              </span>
+              <svg class="channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="credit-connector credit-compact">
+        <span class="credit-tag">Gratis setup</span>
+        <p>Klien yang memulai dari <strong>Market Research</strong> bebas biaya setup saat melanjutkan ke Pengelolaan Meta Ads. Tersedia juga <strong>Bundle Eksekusi</strong> lebih hemat untuk Content Planner + Foto AI.</p>
+      </div>
+    </div>
+
+    <!-- KANAN: DOUBLE-BEZEL PRE-FLIGHT PANEL -->
+    <div class="preflight-side reveal" id="preflight">
+      <div class="bezel-shell">
+        <div class="bezel-core preflight-core">
+          <div class="pf-header">
+            <div>
+              <span class="pf-eyebrow">Pre-Flight Checklist</span>
+              <h2>Lima syarat sebelum iklan nyala</h2>
+            </div>
+            <div class="pf-score-badge">
+              <span class="mono-num" id="liveScore">0</span><span class="mono-num pf-total">/5</span>
+            </div>
+          </div>
+
+          <form id="preflightForm" class="pf-form" novalidate>
+            <label class="pf-field">
+              <span>Nama brand atau UMKM</span>
+              <input type="text" id="brandName" name="brand_name" placeholder="Contoh: Kopi Sare" maxlength="80">
+            </label>
+
+            <label class="pf-field">
+              <span>Layanan yang Anda pertimbangkan</span>
+              <select id="packageSelect" name="package_id">
+                {% for pkg in data.packages %}
+                <option value="{{ pkg.id }}"{% if pkg.id == selected_package_id %} selected{% endif %}>
+                  {{ pkg.number }}. {{ pkg.name }} ({{ pkg.price_range }})
+                </option>
+                {% endfor %}
+              </select>
+            </label>
+
+            <fieldset class="pf-fieldset">
+              <legend>Centang yang sudah siap saat ini</legend>
+              <p class="pf-fieldset-hint">Lima poin ini wajib untuk layanan Pengelolaan Meta Ads. Untuk Market Research, Content Planner, atau Aset Produk AI, cukup centang yang sudah ada.</p>
+              <div class="pf-checks">
+                {% for item in data.preflight_items %}
+                <label class="pf-check" for="pf-{{ item.id }}">
+                  <input type="checkbox" id="pf-{{ item.id }}" name="checked_ids" value="{{ item.id }}">
+                  <div class="pf-check-copy">
+                    <div class="pf-check-head">
+                      <span class="mono-num pf-code">{{ item.code }}</span>
+                      <strong>{{ item.area }}</strong>
+                    </div>
+                    <p>{{ item.requirement }}</p>
+                    <span class="pf-consequence">Bila belum siap: {{ item.consequence }}</span>
+                  </div>
+                </label>
+                {% endfor %}
+              </div>
+            </fieldset>
+
+            <label class="pf-field">
+              <span>Catatan singkat (opsional)</span>
+              <textarea id="notesInput" name="notes" rows="2" placeholder="Misal: foto produk sudah ada, rekaman video menyusul minggu depan." maxlength="280"></textarea>
+            </label>
+
+            <button type="submit" class="btn-pill btn-pill-accent btn-block" id="submitPreflightBtn">
+              <span>Cek kesiapan &amp; buat draf konsultasi</span>
+              <span class="btn-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </span>
+            </button>
+          </form>
+
+          <div class="pf-result" id="preflightResult" hidden aria-live="polite">
+            <div class="pf-result-head">
+              <span class="pf-result-badge" id="resultBadge">-</span>
+              <span class="mono-num pf-result-score" id="resultScore">0/5</span>
+            </div>
+            <p class="pf-result-summary" id="resultSummary"></p>
+            <p class="pf-result-next" id="resultNext"></p>
+
+            <div class="pf-missing" id="resultMissingWrap" hidden>
+              <span class="pf-missing-label">Yang masih perlu disiapkan</span>
+              <ul id="resultMissingList"></ul>
+            </div>
+
+            <div class="pf-draft">
+              <div class="pf-draft-head">
+                <span>Draf pesan konsultasi</span>
+                <button type="button" class="mini-pill-btn" id="copyDraftBtn">Salin draf</button>
+              </div>
+              <pre id="draftText"></pre>
+              <div class="pf-draft-actions" id="draftActions"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

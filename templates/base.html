@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Narampa — Selaras kerjanya, nyata hasilnya.{% endblock %}</title>
+  <meta name="description" content="{% block description %}Narampa membantu UMKM membaca permintaan pasar, menyiapkan materi promosi, dan mengukur iklan mana yang menghasilkan penjualan.{% endblock %}">
+  {% if !canonical_path.is_empty() %}
+  <link rel="canonical" href="{{ data.site_url }}{{ canonical_path }}">
+  <meta property="og:url" content="{{ data.site_url }}{{ canonical_path }}">
+  {% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Narampa">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="{% block og_title %}Narampa — Selaras kerjanya, nyata hasilnya.{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}Narampa membantu UMKM membaca permintaan pasar, menyiapkan materi promosi, dan mengukur iklan mana yang menghasilkan penjualan.{% endblock %}">
+  <meta property="og:image" content="{{ data.site_url }}/static/media/hero/narampa-hero-portfolio.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/static/media/logo/narampa-logomark.png">
+  <link rel="apple-touch-icon" href="/static/media/logo/narampa-logomark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/narampa.css?v=20261228a">
+</head>
+<body class="{% if is_dark_hero %}page-dark-hero{% else %}page-light-hero{% endif %}">
+  <div id="topSentinel" class="top-sentinel" aria-hidden="true"></div>
+
+  <!-- FLOATING ISLAND NAVIGATION -->
+  <header class="island-header {% if is_dark_hero %}is-cinema-mode{% else %}is-light-page{% endif %}" id="islandHeader">
+    <div class="island-bar">
+      <a href="/" class="brand-link" aria-label="Narampa, halaman utama">
+        <span class="wordmark-badge">
+          <img src="/static/media/logo/narampa-wordmark.png" alt="Narampa" class="header-wordmark" width="91" height="22">
+        </span>
+      </a>
+
+      <nav class="island-nav" aria-label="Navigasi utama">
+        <a href="/about"{% if active_nav == "about" %} aria-current="page" class="is-current"{% endif %}>About Us</a>
+        <a href="/portfolio"{% if active_nav == "portfolio" %} aria-current="page" class="is-current"{% endif %}>Portfolio</a>
+        <a href="/services"{% if active_nav == "services" %} aria-current="page" class="is-current"{% endif %}>Services</a>
+        <a href="/contact"{% if active_nav == "contact" %} aria-current="page" class="is-current"{% endif %}>Contact</a>
+      </nav>
+
+      <div class="island-actions">
+        <a href="/contact" class="btn-pill btn-pill-accent btn-pill-sm island-cta">
+          <span>Konsultasi</span>
+          <span class="btn-icon-circle" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+            </svg>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mobileOverlay"
+          aria-label="Buka menu navigasi"
+        >
+          <span class="hb-line hb-line-top"></span>
+          <span class="hb-line hb-line-bottom"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- FULL-SCREEN STAGGERED MENU OVERLAY -->
+  <div class="menu-overlay" id="mobileOverlay" role="dialog" aria-modal="true" aria-label="Menu navigasi Narampa" hidden>
+    <div class="menu-overlay-inner">
+      <nav class="overlay-links" aria-label="Tautan navigasi mobile">
+        <a href="/" class="overlay-link" style="--i: 0">Home</a>
+        <a href="/about" class="overlay-link" style="--i: 1">About Us</a>
+        <a href="/portfolio" class="overlay-link" style="--i: 2">Portfolio</a>
+        <a href="/services" class="overlay-link" style="--i: 3">Services</a>
+        <a href="/contact" class="overlay-link" style="--i: 4">Contact</a>
+      </nav>
+
+      <div class="overlay-meta" style="--i: 5">
+        <p class="overlay-motto">Rampa' Lakona, Nyata Hasella</p>
+        <div class="overlay-contacts">
+          <a href="mailto:{{ data.contact.email }}" class="contact-link contact-link-light">{{ data.contact.email }}</a>
+          <a href="{{ data.contact.instagram_url }}" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-light">Instagram · {{ data.contact.instagram }}</a>
+          <a href="{{ data.contact.threads_url }}" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-light">Threads · {{ data.contact.threads }}</a>
+          <a href="{{ data.contact.tiktok_url }}" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-light">TikTok · {{ data.contact.tiktok }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- BAND PENUTUP BERINGIN TUA (#16382C) & FOOTER -->
+  <footer class="closing-footer">
+    <svg class="supergraphic-n" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#F7F6F2" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M56 276V64c0-14 10-22 24-22h28c24 0 42 12 60 36l48 64"/>
+        <path d="M264 44v212c0 14-10 22-24 22h-28c-24 0-42-12-60-36l-48-64"/>
+        <path d="M84 248V136c0-20 12-34 30-46" stroke-width="10"/>
+        <path d="M236 72v112c0 20-12 34-30 46" stroke-width="10"/>
+      </g>
+    </svg>
+
+    <div class="container closing-inner">
+      <div class="closing-grid">
+        <div class="closing-copy">
+          <h2>Mari mulai dari satu obrolan singkat.</h2>
+          <p>
+            Ceritakan kondisi usaha dan target Anda sekarang. Kami bantu pilihkan langkah yang paling masuk akal untuk dimulai.
+          </p>
+          {% if active_nav != "contact" %}
+          <div class="closing-ctas">
+            <a href="/contact" class="btn-pill btn-pill-accent">
+              <span>Cek kesiapan bisnis</span>
+              <span class="btn-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </span>
+            </a>
+            <a href="/services" class="btn-pill btn-pill-ghost-light">
+              <span>Lihat layanan</span>
+            </a>
+          </div>
+          {% endif %}
+        </div>
+
+        <div class="closing-nav-col">
+          <nav class="footer-links" aria-label="Tautan halaman">
+            <a href="/about">About Us</a>
+            <a href="/portfolio">Portfolio</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+          </nav>
+
+          <div class="footer-connect">
+            <p class="footer-connect-title">Connect with Us!</p>
+            <div class="footer-channel-list">
+              <a href="mailto:{{ data.contact.email }}" class="footer-channel-row">
+                <span class="footer-icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="M3 7l9 6 9-6"/>
+                  </svg>
+                </span>
+                <span class="footer-channel-copy">
+                  <span>Email</span>
+                  <strong>{{ data.contact.email }}</strong>
+                </span>
+                <svg class="footer-channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+
+              <a href="{{ data.contact.instagram_url }}" target="_blank" rel="noopener noreferrer" class="footer-channel-row">
+                <span class="footer-icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <span class="footer-channel-copy">
+                  <span>Instagram</span>
+                  <strong>{{ data.contact.instagram }}</strong>
+                </span>
+                <svg class="footer-channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+
+              <a href="{{ data.contact.threads_url }}" target="_blank" rel="noopener noreferrer" class="footer-channel-row">
+                <span class="footer-icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32l-1.757-1.18c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221Z"/>
+                  </svg>
+                </span>
+                <span class="footer-channel-copy">
+                  <span>Threads</span>
+                  <strong>{{ data.contact.threads }}</strong>
+                </span>
+                <svg class="footer-channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+
+              <a href="{{ data.contact.tiktok_url }}" target="_blank" rel="noopener noreferrer" class="footer-channel-row">
+                <span class="footer-icon-tile" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                  </svg>
+                </span>
+                <span class="footer-channel-copy">
+                  <span>TikTok</span>
+                  <strong>{{ data.contact.tiktok }}</strong>
+                </span>
+                <svg class="footer-channel-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <div class="footer-brand">
+          <span class="footer-mark-badge">
+            <img src="/static/media/logo/narampa-logomark.png" alt="Logo beringin Narampa" width="38" height="29" loading="lazy">
+          </span>
+          <span><strong>Narampa</strong> · <em>Rampa' Lakona, Nyata Hasella</em></span>
+        </div>
+        <span class="footer-road">Since 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/app.js?v=20261228a" defer></script>
+</body>
+</html>

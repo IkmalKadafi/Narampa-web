@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+
+{% block title %}About Us — Narampa{% endblock %}
+{% block description %}Cerita dan filosofi Narampa: dari peribahasa Madura rampa' naong brèngèn korong ke cara kerja riset, promosi, dan pengukuran penjualan.{% endblock %}
+
+{% block content %}
+<!-- 1. FULL-BLEED VIDEO HEADER (Designer drawing banyan logo) -->
+<section class="page-video-hero page-hero-full" aria-label="Filosofi dan cerita Narampa">
+  <div class="backdrop-video-layer" aria-hidden="true">
+    <video
+      id="aboutHeroFilm"
+      class="backdrop-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+    >
+      <source src="/static/media/video/narampa-about-banyan.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="backdrop-veil backdrop-veil-strong" aria-hidden="true"></div>
+
+  <div class="container page-hero-frame">
+    <div class="page-hero-main page-video-hero-inner">
+      <div class="about-hero-banyan">
+        <img src="/static/media/logo/narampa-logomark.png" alt="Logo pohon beringin Narampa" width="60" height="46">
+      </div>
+      <span class="about-kicker">About Us</span>
+      <h1 class="about-editorial-title about-editorial-h1">
+        <span class="about-title-strong">Tumbuh serempak</span>
+        <span class="about-title-soft">di atas satu pijakan data<span class="hero-dot">.</span></span>
+      </h1>
+      <p>
+        Narampa bergerak di bidang riset pasar, pemasaran, dan pengukuran kinerja penjualan. Kami membantu bisnis membaca arah permintaan, menjangkau pembeli dengan penawaran yang tepat, dan menakar kontribusi setiap saluran terhadap pendapatan.
+      </p>
+    </div>
+
+    <div class="hero-bottom-rail hero-rail-about">
+      <span class="hero-rail-note"><em>Rampa' naong brèngèn korong</em></span>
+      <a href="#filosofi" class="hero-rail-jump">Baca filosofi ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2. KAMUS & AKAR FILOSOFI -->
+<section class="editorial-section" id="filosofi">
+  <div class="container about-split">
+    <div class="about-sticky reveal">
+      <div class="bezel-shell">
+        <div class="bezel-core dictionary-folio">
+          <div class="folio-mark-row">
+            <img
+              src="/static/media/logo/narampa-primary-lockup.png"
+              alt="Logo lengkap Narampa"
+              class="folio-lockup"
+              width="144"
+              height="135"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="folio-entry">
+            <div class="folio-headword">
+              <span class="folio-word">Narampa.</span>
+              <span class="folio-phonetic mono-num">/na.ram.pa/</span>
+            </div>
+            <p class="folio-pos">Nomina · <em>Rampa' Lakona, Nyata Hasella</em></p>
+            <p class="folio-gloss">Selaras kerjanya, nyata hasilnya.</p>
+            <p class="folio-origin">
+              Diturunkan dari peribahasa Madura <em>rampa' naong brèngèn korong</em>, yang menggambarkan pohon beringin tumbuh serempak, rindang, dan kokoh menaungi sekelilingnya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <div class="section-intro reveal">
+        <span class="section-pill">Dua Kata Inti</span>
+        <h2 class="section-display">Naong dan Rampa'.</h2>
+        <p class="prose-lead">
+          Di Narampa, filosofi itu menjadi cara kerja sehari-hari: riset pasar, materi promosi, dan pengukuran penjualan dijalankan searah agar setiap biaya menghasilkan dampak yang terukur.
+        </p>
+      </div>
+
+      <div class="roots-grid reveal">
+        <div class="bezel-shell">
+          <div class="bezel-core root-card">
+            <span class="mono-num root-idx">01</span>
+            <h3>Naong</h3>
+            <p class="root-sub">Naungan dan fondasi</p>
+            <p>Membangun struktur depan bisnis yang rapi dan dapat diandalkan sebagai pijakan jualan.</p>
+          </div>
+        </div>
+        <div class="bezel-shell">
+          <div class="bezel-core root-card">
+            <span class="mono-num root-idx">02</span>
+            <h3>Rampa'</h3>
+            <p class="root-sub">Serempak dan selaras</p>
+            <p>Menyatukan profil, katalog, konten, alur chat, dan iklan agar bergerak ke satu arah yang sama, yaitu transaksi.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pillars-section reveal">
+        <h3 class="sub-heading">Lini layanan Narampa</h3>
+        <ol class="pillars-editorial">
+          {% for pillar in data.pillars %}
+          <li class="pillar-item{% if pillar.is_future %} is-future{% endif %}">
+            <span class="pillar-number mono-num">{{ pillar.index }}</span>
+            <div class="pillar-copy">
+              <div class="pillar-head">
+                <h4>{{ pillar.name }}</h4>
+                <span class="pillar-audience">{{ pillar.buyer }}</span>
+              </div>
+              <p>{{ pillar.deliverable }}</p>
+              <span class="pillar-scheme">{{ pillar.scheme }}</span>
+            </div>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. VISI ENTROPIATA (Ilustrasi Risograph Nano Banana) -->
+<section class="editorial-section section-tinted">
+  <div class="container">
+    <div class="section-intro reveal">
+      <span class="section-pill">Berikutnya</span>
+      <h2 class="section-display">Entropiata. <span class="h-muted">Segera.</span></h2>
+      <p class="prose-lead">
+        Sesuatu yang sedang kami siapkan di balik layar.
+      </p>
+    </div>
+
+    <div class="bezel-shell entropiata-frame reveal">
+      <figure class="bezel-core entropiata-core">
+        <img
+          src="/static/media/illus/narampa-illus-entropiata.jpg"
+          alt="Ilustrasi cetak arsitektural jalinan akar beringin yang bertransformasi menjadi grid data terstruktur untuk Entropiata"
+          loading="lazy"
+        >
+      </figure>
+    </div>
+  </div>
+</section>
+{% endblock %}

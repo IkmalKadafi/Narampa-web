@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Narampa N Mark">
+  <!-- Narampa Micro Icon (<24px): Interwoven N with exactly 3 orange (#D96B27) diagonal accents -->
+  <rect width="64" height="64" rx="10" fill="#F7F6F2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 52V14c0-2 1.5-3 3.5-3h4.5c4 0 7 2 10 6l6 8" stroke="#16382C" stroke-width="5"/>
+    <path d="M50 12v38c0 2-1.5 3-3.5 3H42c-4 0-7-2-10-6l-6-8" stroke="#16382C" stroke-width="5"/>
+    <path d="M18 48V28c0-3 2-5 5-7" stroke="#3E6B58" stroke-width="3.5"/>
+    <path d="M46 16v20c0 3-2 5-5 7" stroke="#3E6B58" stroke-width="3.5"/>
+  </g>
+  <!-- Exactly 3 orange (#D96B27) blocks along the diagonal (Riset -> Eksekusi -> Pengukuran) -->
+  <path d="M20 17c3.5 0 6.5 2.5 7 6.5-4-.5-6.5-3-7-6.5Z" fill="#D96B27"/>
+  <rect x="28" y="28" width="8" height="8" rx="2" transform="rotate(45 32 32)" fill="#D96B27"/>
+  <path d="M44 47c-3.5 0-6.5-2.5-7-6.5 4 .5 6.5 3 7 6.5Z" fill="#D96B27"/>
+</svg>

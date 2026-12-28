@@ -1,0 +1,228 @@
+{% extends "base.html" %}
+
+{% block title %}Services — Narampa{% endblock %}
+{% block description %}Empat layanan Narampa untuk UMKM: Market Research, Content Planner, Aset Produk AI, dan Pengelolaan Meta Ads lengkap dengan rentang harga dan batas cakupan.{% endblock %}
+
+{% block content %}
+<!-- 1. FULL-BLEED VIDEO HERO (Pottery alignment video) -->
+<section class="page-video-hero page-hero-full" aria-label="Layanan Narampa">
+  <div class="backdrop-video-layer" aria-hidden="true">
+    <video
+      id="servicesPotteryFilm"
+      class="backdrop-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+    >
+      <source src="/static/media/video/narampa-services-pottery.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="backdrop-veil backdrop-veil-strong" aria-hidden="true"></div>
+
+  <div class="container page-hero-frame">
+    <div class="page-hero-main page-hero-stack">
+      <span class="about-kicker">Services</span>
+      <h1 class="about-editorial-title about-editorial-h1">
+        <span class="about-title-strong">Empat layanan saling terhubung.</span>
+        <span class="about-title-soft">Kenali pasar usaha Anda, lalu jalankan promosi terukur<span class="hero-dot">.</span></span>
+      </h1>
+      <p class="page-hero-lead">
+        Ambil satu layanan dulu sesuai kebutuhan usaha Anda. Mulai dari riset pasar, jadwal konten, variasi visual produk, atau langsung ke pengelolaan iklan.
+      </p>
+    </div>
+
+    <nav class="hero-bottom-rail hero-rail-4" aria-label="Lompat ke layanan">
+      {% for pkg in data.packages %}
+      <a href="#layanan-{{ pkg.id }}" class="hero-rail-item">
+        <span class="hero-rail-kicker mono-num">{{ pkg.number }}</span>
+        <span class="hero-rail-title">{{ pkg.name }}</span>
+        <span class="hero-rail-meta mono-num">Mulai {{ pkg.price_start }}</span>
+      </a>
+      {% endfor %}
+    </nav>
+  </div>
+</section>
+
+<!-- 2. KATALOG 4 LAYANAN KONSUMEN (Editorial Split + Double-Bezel Tier Cards) -->
+<section class="editorial-section section-tinted" id="katalog">
+  <div class="container">
+    <div class="catalog-stack">
+      {% for pkg in data.packages %}
+      <article class="service-catalog-block reveal" id="layanan-{{ pkg.id }}">
+        <div class="catalog-intro">
+          <div class="catalog-meta-line">
+            <span class="mono-num catalog-num">{{ pkg.number }}</span>
+            <span class="catalog-cat">{{ pkg.category_tag }}</span>
+            <span class="catalog-sla mono-num">{{ pkg.sla_duration }}</span>
+          </div>
+
+          <h2 class="catalog-title">{{ pkg.name }}</h2>
+          <p class="catalog-summary">{{ pkg.headline_summary }}</p>
+
+          <div class="catalog-price-head">
+            <span class="mono-num catalog-price-range">{{ pkg.price_range }}</span>
+            <span class="catalog-price-note">{{ pkg.price_unit_note }}</span>
+          </div>
+
+          <dl class="catalog-notes">
+            <div>
+              <dt>Cocok untuk</dt>
+              <dd>{{ pkg.best_for }}</dd>
+            </div>
+            <div>
+              <dt>Perlu diketahui di awal</dt>
+              <dd>{{ pkg.consumer_note }}</dd>
+            </div>
+          </dl>
+
+          <div class="catalog-cta-wrap">
+            <a href="/contact?paket={{ pkg.id }}" class="btn-pill {% if pkg.id == "meta-ads" %}btn-pill-accent{% else %}btn-pill-primary{% endif %}">
+              <span>Konsultasi {{ pkg.name }}</span>
+              <span class="btn-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="catalog-tiers">
+          <div class="tier-stack">
+            {% for tier in pkg.tiers %}
+            <div class="bezel-shell">
+              <div class="bezel-core tier-row-card">
+                <div class="tier-row-head">
+                  <h3>{{ tier.name }}</h3>
+                  <span class="mono-num tier-row-price">{{ tier.price }}</span>
+                </div>
+                <p class="tier-row-scope">{{ tier.scope }}</p>
+                <p class="tier-row-handover"><strong>Yang Anda terima:</strong> {{ tier.handover }}</p>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+
+          {% if pkg.id == "market-research" %}
+          <div class="service-callout">
+            <span class="callout-tag">Catatan</span>
+            <p>Lanjut ke Pengelolaan Meta Ads setelah riset ini bebas biaya setup.</p>
+          </div>
+          {% endif %}
+
+          {% if pkg.id == "aset-produk-ai" %}
+          <div class="service-callout">
+            <span class="callout-tag">Cara kerja</span>
+            <p>Kami kirim 1 foto contoh untuk Anda setujui dulu sebelum sisa aset diproduksi.</p>
+          </div>
+          {% endif %}
+
+          {% if pkg.id == "meta-ads" %}
+          <div class="service-callout service-callout-dark">
+            <span class="callout-tag callout-tag-accent">Isi laporan</span>
+            <p>Laporan disajikan dalam empat angka: biaya iklan terpakai, klik, chat masuk beserta biaya per chat, dan catatan transaksi.</p>
+          </div>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- 3. CARA KAMI BEKERJA + VIDEO HYBRID CREATIVE -->
+<section class="editorial-section" id="alur">
+  <div class="container">
+    <div class="section-intro reveal">
+      <span class="section-pill">Cara Kerja</span>
+      <h2 class="section-display">Alur kerja yang ringkas. <span class="h-muted">Dari brief awal sampai serah terima.</span></h2>
+    </div>
+
+    <div class="sla-split">
+      <div class="sla-sticky-media reveal">
+        <div class="bezel-shell">
+          <figure class="bezel-core film-card">
+            <div class="film-card-viewport">
+              <video
+                id="hybridFilm"
+                class="film-card-video"
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                data-lazy-play
+                aria-label="Proses dokumentasi produk UMKM di cahaya jendela natural"
+              >
+                <source src="/static/media/video/narampa-hybrid-creative.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="film-card-progress" aria-hidden="true">
+              <div class="film-card-progress-fill" data-progress-for="hybridFilm"></div>
+            </div>
+            <figcaption class="film-card-meta">
+              <span>Foto produk yang bersih memudahkan pembuatan konten dan iklan</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <ol class="timeline-list">
+        {% for step in data.sla_steps %}
+        <li class="timeline-step reveal">
+          <div class="step-left">
+            <span class="step-num mono-num">{{ step.step_code }}</span>
+            <span class="step-window">{{ step.window }}</span>
+          </div>
+          <div class="step-body">
+            <h3>{{ step.title }}</h3>
+            <p>{{ step.detail }}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PEMBAGIAN TANGGUNG JAWAB (Jujur & Transparan untuk Konsumen) -->
+<section class="editorial-section section-tinted">
+  <div class="container">
+    <div class="section-intro reveal">
+      <span class="section-pill">Batas Layanan</span>
+      <h2 class="section-display">Pembagian peran. <span class="h-muted">Jelas sejak awal kerja sama.</span></h2>
+    </div>
+
+    <div class="responsibility-grid">
+      <div class="bezel-shell reveal">
+        <div class="bezel-core resp-core">
+          <h3 class="resp-heading">Yang ditangani Narampa</h3>
+          <dl class="resp-list">
+            {% for item in data.narampa_responsibilities %}
+            <div>
+              <dt>{{ item.title }}</dt>
+              <dd>{{ item.detail }}</dd>
+            </div>
+            {% endfor %}
+          </dl>
+        </div>
+      </div>
+
+      <div class="bezel-shell reveal">
+        <div class="bezel-core resp-core">
+          <h3 class="resp-heading">Yang tetap dipegang tim Anda</h3>
+          <dl class="resp-list">
+            {% for item in data.client_responsibilities %}
+            <div>
+              <dt>{{ item.title }}</dt>
+              <dd>{{ item.detail }}</dd>
+            </div>
+            {% endfor %}
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

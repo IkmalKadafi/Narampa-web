@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Halaman tidak ditemukan — Narampa{% endblock %}
+{% block description %}Halaman yang Anda cari tidak tersedia atau sudah dipindahkan.{% endblock %}
+
+{% block content %}
+<section class="not-found-section">
+  <div class="container not-found-inner">
+    <span class="section-pill">404 · Tidak ditemukan</span>
+    <h1 class="page-display">Halaman tidak ditemukan<span class="hero-dot">.</span></h1>
+    <p class="prose-lead">
+      Tautan yang Anda buka mungkin sudah berubah atau tidak tersedia. Silakan kembali ke beranda atau lihat daftar layanan Narampa.
+    </p>
+    <div class="not-found-actions">
+      <a href="/" class="btn-pill btn-pill-primary">
+        <span>Kembali ke beranda</span>
+        <span class="btn-icon-circle" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/>
+          </svg>
+        </span>
+      </a>
+      <a href="/services" class="text-link-editorial">Lihat layanan →</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
