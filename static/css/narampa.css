@@ -347,7 +347,9 @@ textarea {
 }
 
 .btn-pill:active { transform: scale(0.98); }
+.btn-pill:not(:has(.btn-icon-circle)) { padding: 10px 20px; }
 .btn-pill-sm { padding: 4px 4px 4px 16px; font-size: 13px; gap: 10px; }
+.btn-pill-sm:not(:has(.btn-icon-circle)) { padding: 8px 16px; }
 
 .btn-pill-ghost-light {
   padding: 11px 22px;

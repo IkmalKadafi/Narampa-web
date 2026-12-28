@@ -493,7 +493,18 @@
           const mailLink = document.createElement('a');
           mailLink.href = data.mailto_url;
           mailLink.className = 'btn-pill btn-pill-accent btn-pill-sm';
-          mailLink.textContent = 'Kirim lewat Email';
+
+          const labelEl = document.createElement('span');
+          labelEl.textContent = 'Kirim lewat Email';
+
+          const iconWrap = document.createElement('span');
+          iconWrap.className = 'btn-icon-circle';
+          iconWrap.setAttribute('aria-hidden', 'true');
+          iconWrap.innerHTML =
+            '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10"/></svg>';
+
+          mailLink.appendChild(labelEl);
+          mailLink.appendChild(iconWrap);
           draftActions.appendChild(mailLink);
         }
         if (data.instagram_url) {
